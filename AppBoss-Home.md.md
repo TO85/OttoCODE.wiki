@@ -18,7 +18,7 @@ AppBoss is a *nix _(Initially Lubuntu/lxqt)_ desktop application for managing ho
   * https://ubuntuforums.org/showthread.php?t=2430541
   * https://ubuntuforums.org/showthread.php?t=2446382
 
-#### Menu Structure
+#### [Menu Structure](AppMenuStructure.md)
 
 The menu structure is defined by `/etc/xdg/menus/lxqt-applications.menu`.
 
