@@ -7,11 +7,16 @@ AppBoss is a *nix _(Initially Lubuntu/lxqt)_ desktop application for managing ho
 * Reference:
   * [Lubuntu: Chapter 5.1 - LXQt Panel](https://manual.lubuntu.me/stable/5/5.1/lxqt-panel.html)
   * [FreeDesktop.org Specifications](https://www.freedesktop.org/wiki/Specifications/)
+  * [LXDE Wiki: Main Menu](https://wiki.lxde.org/en/Main_Menu)
 
 ### Application Menu
 
 * Reference:
   * [Desktop Application Menu Specification](https://specifications.freedesktop.org/menu-spec/menu-spec-latest.html#introduction)
+* Q&A
+  * https://discourse.lubuntu.me/t/applications-not-appearing-in-lxqt-app-menu-if-installed-from-snap-or-through-terminal/121
+  * https://ubuntuforums.org/showthread.php?t=2430541
+  * https://ubuntuforums.org/showthread.php?t=2446382
 
 #### Menu Structure
 
